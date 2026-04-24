@@ -1,0 +1,14 @@
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Debug\net9.0-windows\Dimmer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Debug\net9.0-windows\Dimmer.AssemblyInfoInputs.cache
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Debug\net9.0-windows\Dimmer.AssemblyInfo.cs
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Debug\net9.0-windows\Dimmer.csproj.CoreCompileInputs.cache
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\bin\Debug\net9.0-windows\Dimmer.exe
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\bin\Debug\net9.0-windows\Dimmer.deps.json
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\bin\Debug\net9.0-windows\Dimmer.runtimeconfig.json
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\bin\Debug\net9.0-windows\Dimmer.dll
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\bin\Debug\net9.0-windows\Dimmer.pdb
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Debug\net9.0-windows\Dimmer.dll
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Debug\net9.0-windows\refint\Dimmer.dll
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Debug\net9.0-windows\Dimmer.pdb
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Debug\net9.0-windows\Dimmer.genruntimeconfig.cache
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Debug\net9.0-windows\ref\Dimmer.dll

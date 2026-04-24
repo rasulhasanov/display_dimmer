@@ -1,0 +1,2 @@
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\bin\Release\net9.0-windows\win-x64\publish\Dimmer.pdb
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\bin\Release\net9.0-windows\win-x64\publish\Dimmer.exe

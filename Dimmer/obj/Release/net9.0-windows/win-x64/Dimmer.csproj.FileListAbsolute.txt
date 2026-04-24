@@ -1,0 +1,14 @@
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\bin\Release\net9.0-windows\win-x64\Dimmer.exe
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\bin\Release\net9.0-windows\win-x64\Dimmer.deps.json
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\bin\Release\net9.0-windows\win-x64\Dimmer.runtimeconfig.json
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\bin\Release\net9.0-windows\win-x64\Dimmer.dll
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\bin\Release\net9.0-windows\win-x64\Dimmer.pdb
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Release\net9.0-windows\win-x64\Dimmer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Release\net9.0-windows\win-x64\Dimmer.AssemblyInfoInputs.cache
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Release\net9.0-windows\win-x64\Dimmer.AssemblyInfo.cs
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Release\net9.0-windows\win-x64\Dimmer.csproj.CoreCompileInputs.cache
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Release\net9.0-windows\win-x64\Dimmer.dll
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Release\net9.0-windows\win-x64\refint\Dimmer.dll
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Release\net9.0-windows\win-x64\Dimmer.pdb
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Release\net9.0-windows\win-x64\Dimmer.genruntimeconfig.cache
+C:\Users\Rasul Hasanov\Desktop\Dimmer\Dimmer\obj\Release\net9.0-windows\win-x64\ref\Dimmer.dll
